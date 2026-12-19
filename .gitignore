@@ -41,8 +41,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Yerel Claude Code ayarları
-.claude/
+# Yerel Claude Code ayarları (paylaşılan .claude/settings.json hariç)
+.claude/*
+!.claude/settings.json
 
 # Üretilmiş Edge Function kopyaları — kaynak her zaman lib/*.ts, bkz.
 # scripts/build-edge-function.mjs. Deploy öncesi `npm run build:edge`.
